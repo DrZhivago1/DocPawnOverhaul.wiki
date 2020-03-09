@@ -1,4 +1,4 @@
-_Version(DD/MM/YYYY)_  
+__Version(DD/MM/YYYY)__  
 **v1.1.0.1 (09/03/2020)**
 ```
 Updated to display 1.1 RimWorld version support.
