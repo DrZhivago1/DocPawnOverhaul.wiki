@@ -1,4 +1,8 @@
 _Version(DD/MM/YYYY)_  
+**v1.1.0.2 (23/04/2020)**
+```
+Updated body percentages to reduce total body coverage to 100% instead of 107%
+```
 **v1.1.0.1 (09/03/2020)**
 ```
 Updated to display 1.1 RimWorld version support.
