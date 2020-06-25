@@ -1,4 +1,8 @@
 _Version(DD/MM/YYYY)_  
+**v1.1.0.3 (24/06/2020)**
+```
+Balance pass on pain percentage. Thanks to jloustaunau for proposing values which were considered.
+```
 **v1.1.0.2 (23/04/2020)**
 ```
 Updated body percentages to reduce total body coverage to 100% instead of 107%
