@@ -1,4 +1,8 @@
 _Version(DD/MM/YYYY)_  
+**v1.2.1.0 (28/08/2020)**
+```
+Release and update for RimWorld 1.2
+```
 **v1.1.0.3 (24/06/2020)**
 ```
 Balance pass on pain percentage. Thanks to jloustaunau for proposing values which were considered.
