@@ -1,4 +1,8 @@
 _Version(DD/MM/YYYY)_  
+**v1.2.1.1 (30/08/2020)**
+```
+2nd balance pass on pain
+```
 **v1.2.1.0 (28/08/2020)**
 ```
 Release and update for RimWorld 1.2
