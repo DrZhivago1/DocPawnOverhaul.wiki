@@ -1,4 +1,8 @@
 _Version(DD/MM/YYYY)_  
+**v1.3.0.0 (29/07/2021)**
+```
+RimWorld 1.3 release
+```
 **v1.2.1.1 (30/08/2020)**
 ```
 2nd balance pass on pain
